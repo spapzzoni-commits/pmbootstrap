@@ -124,7 +124,7 @@ def remote_to_name_and_clean_url(remote_line: str) -> tuple[str, str]:
         # GitLab CI adds an authentication segment to the URL, which needs to be removed to be able
         # to match against the expected URLs later.
         parsed = urlparse(url_part)
-        clean_url = f"{parsed.scheme}://{parsed.hostname}{parsed.path}"
+        clean_url = f"{parsed.scheme}://{parsed.hostname}:3000{parsed.path}"
     else:
         clean_url = url_part
 

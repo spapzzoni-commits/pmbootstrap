@@ -581,8 +581,7 @@ git_repos = {
         "git@gitlab.alpinelinux.org:alpine/aports.git",
     ],
     "pmaports": [
-        "https://gitlab.nura.eco/nura/pmaports.git",
-        "git@gitlab.nura.eco:nura/pmaports.git",
+        "https://maelle.papazzoni.fr:3000/sylvain/pmaports.git",
     ],
 }
 
